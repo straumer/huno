@@ -1,0 +1,12 @@
+[package]
+name = "huno"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nostr-sdk = { git = "https://github.com/rust-nostr/nostr.git" }
+nostr-gossip-memory = { git = "https://github.com/rust-nostr/nostr.git" }
+toml = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+regex = "1.12"
